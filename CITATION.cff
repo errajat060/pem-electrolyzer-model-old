@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this model, please cite it as below.
+type: software
+title: PEM water electrolyzer model and least-cost dispatch in Python, MATLAB and GAMS
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+    affiliation: Brandenburg University of Technology Cottbus-Senftenberg
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+repository-code: https://github.com/errajat060/pem-electrolyzer-model
