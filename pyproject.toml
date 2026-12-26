@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pem-electrolyzer-model"
+version = "0.1.0"
+description = "PEM water electrolyzer cell model and least-cost dispatch in Python, MATLAB and GAMS"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rajat Kumar" }]
+keywords = ["hydrogen", "electrolysis", "PEM", "energy systems", "optimization", "GAMS"]
+dependencies = ["numpy>=2.0", "scipy>=1.13"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
