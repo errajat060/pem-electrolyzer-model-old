@@ -17,7 +17,7 @@ HHV_H2 = 39.4  # kWh/kg
 
 @dataclass(frozen=True)
 class Cell:
-    """One PEM cell. Kinetics and membrane defaults follow the thesis."""
+    """One PEM cell. Kinetics and membrane defaults follow the earlier study."""
 
     temperature: float = 353.15
     p_h2: float = 30.0

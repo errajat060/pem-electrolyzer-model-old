@@ -18,19 +18,19 @@ Where each equation and number comes from. Where the original source could not b
 
 | What | Source |
 |---|---|
-| Stack size, layer thickness, i0, controller gains, cooler and pump sizes | MathWorks example [4], as used in the thesis |
-| α = 0.5 | Thesis, Table 8 |
-| Solar and wind profile | Thesis, Tables 10 and 11: assumed profiles, not measurements |
+| Stack size, layer thickness, i0, controller gains, cooler and pump sizes | MathWorks example [4], as used in the earlier study |
+| α = 0.5 | Earlier study |
+| Solar and wind profile | Earlier study: assumed profiles, not measurements |
 | Prices, solar power and demand in the dispatch example | Made up |
 | Loop water volume, valve discharge coefficient | Assumptions for this repository |
 
 ## What is whose work
 
 - The **structure of the plant** (parts, control loops, most parameters) follows the MathWorks example "PEM Electrolysis
-  System" [4]. The thesis extended that example.
+  System" [4]. The earlier study extended that example.
 - The **code** in this repository is new, written in plain MATLAB and Python.
   It contains no MathWorks code.
-- The reference polarization curve used in the thesis is from Espinosa-López et al. [5]. Its data are not included here.
+- The reference polarization curve used in the earlier study is from Espinosa-López et al. [5]. Its data are not included here.
 
 ## Literature
 

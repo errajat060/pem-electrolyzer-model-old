@@ -14,7 +14,7 @@ import numpy as np
 from pemwe import simulate
 
 HOURS = np.arange(24) * 3600.0
-# Hourly power in kW (thesis, Tables 10 and 11): assumed profiles, not measurements.
+# Hourly power in kW (from the earlier study): assumed profiles, not measurements.
 SOLAR_KW = np.array([0, 0, 0, 0, 0, 0, 0.57, 13.1, 44.9, 74.5, 96.4, 100,
                      97.5, 89.5, 65.8, 34, 7.61, 0, 0, 0, 0, 0, 0, 0])
 WIND_KW = np.array([20, 18, 15, 12, 10, 15, 30, 35, 25, 20, 25, 35,

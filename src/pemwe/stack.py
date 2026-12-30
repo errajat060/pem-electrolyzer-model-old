@@ -10,7 +10,7 @@ from .cell import F, M_H2, Cell
 
 @dataclass(frozen=True)
 class Stack:
-    """Cells in series. The default size follows the thesis."""
+    """Cells in series. The default size follows the earlier study."""
 
     cells: int = 50
     area_cm2: float = 280.0

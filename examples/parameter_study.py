@@ -1,4 +1,4 @@
-"""Parameter study and 24-hour wind day with the settings of the thesis."""
+"""Parameter study and 24-hour wind day with the settings of the earlier study."""
 
 from pathlib import Path
 
@@ -10,7 +10,7 @@ import numpy as np
 
 from pemwe import Cell, Stack
 
-# Hourly wind power in kW (thesis, Table 11): an assumed profile, not a measurement.
+# Hourly wind power in kW (from the earlier study): an assumed profile, not a measurement.
 WIND_KW = np.array([20, 18, 15, 12, 10, 15, 30, 35, 25, 20, 25, 35,
                     28, 35, 25, 20, 15, 25, 15, 25, 15, 20, 25, 20.0])
 
@@ -47,4 +47,4 @@ if __name__ == "__main__":
     right.set(ylabel="Hydrogen (g/s)", ylim=(0, 0.32))
     handles = [*ax.get_legend_handles_labels()[0], *right.get_legend_handles_labels()[0]]
     ax.legend(handles=handles, loc="upper right")
-    fig.savefig(Path(__file__).parents[1] / "docs" / "thesis_study.svg", metadata={"Date": None})
+    fig.savefig(Path(__file__).parents[1] / "docs" / "parameter_study.svg", metadata={"Date": None})

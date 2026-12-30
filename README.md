@@ -29,7 +29,7 @@ git clone https://github.com/errajat060/pem-electrolyzer-model
 cd pem-electrolyzer-model
 pip install -e ".[dev]"
 pytest
-python examples/thesis_study.py   # parameter study
+python examples/parameter_study.py   # parameter study
 python examples/plant_study.py    # complete plant
 ```
 
@@ -65,20 +65,20 @@ In GAMS: `python examples/export_gams.py`, then run `gams/dispatch.gms` from the
 
 ![Load steps, solar day and wind day](docs/plant_study.svg)
 
-`simulate` follows the plant minute by minute. The input profiles are those of the thesis.
+`simulate` follows the plant minute by minute. The input profiles are those of an earlier Simscape study.
 
-| Case | Hydrogen | Electricity | This model | Thesis figures and text |
+| Case | Hydrogen | Electricity | This model | Earlier study |
 |---|---|---|---|---|
 | Full load, 2,000 A | 1.04 g/s | 243 kW, 95 kW heat | 121.8 V | about 120 V, 250 kW, 100 kW heat |
 | Half load, 1,000 A | 0.52 g/s | 97 kW, 23 kW heat | 97.4 V | about 100 V, 100 kW |
 | Solar day | 12.59 kg | 624 kWh | up to 97.9 V | nearly 95 V |
 | Wind day | 11.73 kg | 508 kWh | 78 to 85 V | 76 to 83 V |
 
-The solar and wind days start cold here. The thesis holds the stack at 80 °C.
+The solar and wind days start cold here. The earlier study holds the stack at 80 °C.
 
 ## Parameter study
 
-![Parameter study and wind day](docs/thesis_study.svg)
+![Parameter study and wind day](docs/parameter_study.svg)
 
 ## Equations
 
@@ -116,18 +116,17 @@ The GAMS test is skipped where GAMS is not installed, which includes the automat
 ## Limits
 
 - **Not calibrated.** With the defaults, the cell voltage is 6 to 8 % below the reference curve used in the
-  thesis (Espinosa-López et al., 2018, 80 °C). Fit `i0` and `alpha` to your own data before using the numbers.
+  earlier study (Espinosa-López et al., 2018, 80 °C). Fit `i0` and `alpha` to your own data before using the numbers.
 - No degradation, gas crossover or mass-transport limit. The cell model is steady state; the plant model includes warm-up.
 - The plant model simplifies the fluid side: ideal gases, well-mixed volumes, no pressure drop in pipes.
 - Energy use covers the cell only, not pumps, power electronics, drying or compression.
 
 ## Background
 
-The equations and most parameters come from my master's thesis, *Modelling and validation of a
-renewable-integrated PEM water electrolyzer in MATLAB-Simulink/Simscape with parametric analysis*
-(BTU Cottbus-Senftenberg, 2026). The thesis extended an existing Simscape model from MathWorks. This repository is a separate
+The equations and most parameters come from an earlier Simscape study, which extended an existing model
+from MathWorks. This repository is a separate
 implementation written afterwards in plain MATLAB and Python. The plant model has the same main parts, sizes and
-controller gains, but contains no Simscape code, and its results are not the thesis results.
+controller gains, but contains no Simscape code, and its results are not those of the earlier study.
 
 ## References
 

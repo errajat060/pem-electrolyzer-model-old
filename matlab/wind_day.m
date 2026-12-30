@@ -1,5 +1,5 @@
 % 24-hour wind day with a 50-cell, 280 cm^2 stack, solved with fzero.
-% Same case as examples/thesis_study.py.
+% Same case as examples/parameter_study.py.
 wind_kW = [20 18 15 12 10 15 30 35 25 20 25 35 28 35 25 20 15 25 15 25 15 20 25 20]';
 cells = 50; area = 280; F = 96485.33212; M_H2 = 2.01588e-3;
 
